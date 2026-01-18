@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SpecRank</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>SpecRank</h1>
+        <div class="score" id="resultCount">0</div>
+      </div>
+
+      <div class="panel">
+        <div class="label">Batch Config</div>
+        <div class="kv config">
+          <label for="maxItems">最大数量</label>
+          <input id="maxItems" type="number" min="1" max="80" />
+          <label for="delayMs">打开间隔(ms)</label>
+          <input id="delayMs" type="number" min="300" max="5000" />
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="label">Progress</div>
+        <div class="progress" id="progressText">等待采集...</div>
+      </div>
+
+      <div class="actions">
+        <button class="primary" id="batchBtn">批量采集列表页</button>
+        <button class="secondary" id="downloadBtn">下载CSV</button>
+      </div>
+
+      <div class="actions">
+        <button class="secondary" id="collectCurrentBtn">采集当前详情</button>
+        <button class="ghost" id="clearBtn">清空结果</button>
+      </div>
+
+      <div class="status" id="status"></div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

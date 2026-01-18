@@ -1,0 +1,144 @@
+:root {
+  --bg: #f6f1e9;
+  --ink: #1f2933;
+  --accent: #ff7a18;
+  --muted: #6b6f76;
+  --panel: #fffaf2;
+  --border: #e6d7c3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+  background: radial-gradient(circle at top, #fff3d9 0%, #f6f1e9 40%, #efe4d3 100%);
+  color: var(--ink);
+  width: 360px;
+}
+
+.container {
+  padding: 14px 14px 16px;
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 18px;
+  letter-spacing: 0.3px;
+}
+
+.score {
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.label {
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 6px;
+}
+
+.kv {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 10px;
+  font-size: 13px;
+}
+
+.kv div {
+  padding: 2px 0;
+}
+
+.explain {
+  max-height: 120px;
+  overflow: auto;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.explain ul {
+  padding-left: 16px;
+  margin: 0;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+button {
+  border: none;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+button.primary {
+  background: var(--accent);
+  color: #1b1b1b;
+}
+
+button.secondary {
+  background: #1f2933;
+  color: #f5f5f5;
+}
+
+button.ghost {
+  background: transparent;
+  color: #1f2933;
+  border: 1px solid var(--border);
+}
+
+.config label {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.config input {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: #fffdf8;
+  font-size: 13px;
+}
+
+.progress {
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.status {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.error {
+  color: #b42318;
+}

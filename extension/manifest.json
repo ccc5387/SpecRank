@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "SpecRank Collector",
+  "version": "0.1.0",
+  "description": "Collect Taobao/Tmall desktop PC listings.",
+  "permissions": ["activeTab", "scripting", "tabs", "storage", "downloads"],
+  "host_permissions": [
+    "https://*.taobao.com/*",
+    "https://*.tmall.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.taobao.com/*",
+        "https://*.tmall.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
